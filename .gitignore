@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Figma
+__figma__entrypoint__.ts
+
+# Plans
+plans/
